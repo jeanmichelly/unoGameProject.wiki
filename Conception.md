@@ -47,8 +47,7 @@ Pour assurer l’unicité d’un talon et d’une pioche sur le plateau de jeu n
 ## Les règles du jeu : La classe GameRules
 Pour satisfaire notre volonté de maintenir l’application avec le moins d’effort possible, nous avons conçu cette classe pour permettre le paramétrage des différentes règles du jeu. Ceci permet de mieux maintenir l’application puis d’intégrer facilement des tests unitaires. Pour cela nous avons utilisé le patron Fabrique qui permet d’initialiser le mode de jeu selon le choix d’un utilisateur. Cela permet donc de prévoir des extensions de variantes de jeu. Malgré qu’il soit déconseillé de rendre la visibilité des attributs en publique, nous en avons déclaré certains mais qui sont des constantes et donc pas modifiable.
 
-## Le plateau
-### La classe Board
+## Le plateau : La classe Board
 Il s’agit ici de la classe prépondérante à notre application. Naturellement il ne peut y avoir qu’un seul plateau de jeu, d’où la nécessité d’utiliser le pattern Singleton. Le plateau de jeu est composé de 4 éléments nécessaires au déroulement d’une partie UNO : Un talon, une pioche, plusieurs joueurs, et enfin les règles du jeu. Ce plateau possède également 2 données essentielles: un curseur permettant d’identifier à qui est le tour de jouer et le sens de jeu qui a donc 2 valeurs possibles. Nous avons préféré utilisé 1 et – 1(respectivement le sens horaire et antihoraire) pour s’en servir à déplacer le curseur directement. Nous avons pensé à intégrer une classe partie et manche pour avoir accès à un historique. Par la suite, nous avons constaté que nous n’avions pas besoin de le sauvegarder au sein du programme mais en externe (fichier ou base de données).
 
 ## Les joueurs
