@@ -35,4 +35,4 @@ On peut changer la langue du jeu en anglais ou en français.
 
 # Interface console
 ![](http://img15.hostingpics.net/pics/829942console.png)
-Cette interface a pour but de tester le moteur du jeu.
+Cette interface a pour but de tester le moteur du jeu à travers une interface en ligne de commande.
