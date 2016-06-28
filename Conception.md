@@ -62,3 +62,7 @@ Les différentes stratégies que possède ce type de joueur :
 * Priorité aux cartes ayant des effets
 * Aucune priorité
 
+# Mise en oeuvre d'un tour de jeu
+![](http://img15.hostingpics.net/pics/293178sequence.png)
+Afin de rendre le diagramme le plus exhaustif possible, nous avons retiré certaines interactions qu’on a considérées inutiles pour éviter de le surcharger. En effet, ces interactions ne sont que les éléments que l’on utilise dans le jeu réel. Cela permet donc de connaître le fonctionnement pour une version électronique.
+Nous ne considérons pas le tour de jeu à la fin d’une partie qui nécessiterait de prendre en compte que le joueur doit signaler « UNO » et la comptabilisation des points.
