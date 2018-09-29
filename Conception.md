@@ -1,6 +1,6 @@
 # Fonctionnalités de l'application : Diagramme des cas d'utilisation
 
-![](http://img15.hostingpics.net/pics/63749111cu.png)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538235961-usecaseuno.png)
 
 ## Jouer
 Il s’agit littéralement de “jouer son tour de jeu” et non pas “jouer une carte”. Le joueur a la possibilité de poser une carte, piocher une carte ou passer son tour. Nous avons donc utilisé le lien de généralisation entre "Jouer" et ces trois cas d’utilisation puisque lorsqu’un utilisateur joue, il est obligé d'exécuter au moins une de ces trois actions. 
@@ -19,7 +19,7 @@ On peut également recevoir des pénalités si l’on oublie de signaler « uno
 
 # Diagramme des classes
 
-![](http://img15.hostingpics.net/pics/498688classes.png)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538236028-diagramclass.png)
 
 Pour rendre le diagramme de classe le plus clair possible, nous avons préféré éviter d’y mettre les getters et setters ainsi que les constructeurs.
 
@@ -63,6 +63,6 @@ Les différentes stratégies que possède ce type de joueur :
 * Aucune priorité
 
 # Mise en oeuvre d'un tour de jeu
-![](http://img15.hostingpics.net/pics/293178sequence.png)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538236100-diagramsequence.png)
 Afin de rendre le diagramme le plus exhaustif possible, nous avons retiré certaines interactions qu’on a considérées inutiles pour éviter de le surcharger. En effet, ces interactions ne sont que les éléments que l’on utilise dans le jeu réel. Cela permet donc de connaître le fonctionnement pour une version électronique.
 Nous ne considérons pas le tour de jeu à la fin d’une partie qui nécessiterait de prendre en compte que le joueur doit signaler « UNO » et la comptabilisation des points.
