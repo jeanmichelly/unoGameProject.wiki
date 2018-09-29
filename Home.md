@@ -6,15 +6,15 @@ Le jeu est constitué de 108 cartes, qui ont chacune des caractéristiques. Ains
 Un écran de démarrage s'affiche brièvement avant d'afficher le menu principal
 
 # Menu principal
-![](http://img15.hostingpics.net/pics/947846422.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538234709-2.jpg)
 Le menu principal permet de lancer une partie, charger une partie préalablement sauvegardé, de changer de langue (anglais, français) ou de quitter l'application.
 
 # Création d'une partie
-![](http://img15.hostingpics.net/pics/820271664.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538234783-4.jpg)
 Pour créer une partie, on peut choisir le nombre de joueurs humains et ordinateurs et le mode de jeu.
 
 # Sélection d'une carte en cours de partie
-![](http://img15.hostingpics.net/pics/631876665.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538234817-5.jpg)
 Lorsque l'on survole une carte, la carte se soulève pour être distinguée des autres. Puis si on clique sur la carte elle reste en position et s'illumine.
 
 # Choix de la couleur pour une carte "+4" ou "joker"
