@@ -2,7 +2,7 @@ Au cours de ce projet, nous avons été amenés à développer en langage Java, 
 Le jeu est constitué de 108 cartes, qui ont chacune des caractéristiques. Ainsi, lorsqu’un joueur joue une carte, des comportements peuvent différer. Il est composé de différents éléments et il a un bon nombre de possibilité d’extension.
 
 # Ecran de démarrage
-![](http://img15.hostingpics.net/pics/330477321.jpg)
+![](https://imgur.com/vb7eEXk)
 Un écran de démarrage s'affiche brièvement avant d'afficher le menu principal
 
 # Menu principal
