@@ -18,19 +18,19 @@ Pour créer une partie, on peut choisir le nombre de joueurs humains et ordinate
 Lorsque l'on survole une carte, la carte se soulève pour être distinguée des autres. Puis si on clique sur la carte elle reste en position et s'illumine.
 
 # Choix de la couleur pour une carte "+4" ou "joker"
-![](http://img15.hostingpics.net/pics/312972766.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538234947-6.jpg)
 Lorsque l'on choisit de jouer une carte "+4" ou "joker", on peut choisir la couleur de la carte.
 
 # Couleur d'une carte "+4" mise à jour
-![](http://img15.hostingpics.net/pics/454913887.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538235007-7.jpg)
 Lorsque l'on choisit choisit une couleur d'une carte "+4" ou "joker", la couleur de la carte change en conséquence.
 
 # Fin d'une partie
-![](http://img15.hostingpics.net/pics/786448888.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538235033-8.jpg)
 On peut visualiser la différence de points en fin de partie et passer à une autre manche.
 
 # Multi-langue
-![](http://img15.hostingpics.net/pics/270456183.jpg)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538235050-3.jpg)
 On peut changer la langue du jeu en anglais ou en français.
 
 # Interface console
